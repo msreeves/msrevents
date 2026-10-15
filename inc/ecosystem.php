@@ -9,19 +9,19 @@ function msrevents_get_ecosystem_link_defaults() {
 	return array(
 		'awards'     => array(
 			'label'       => __( 'MSR Awards', 'msrevents' ),
-			'url'         => 'http://msrevents.local:8888/msrawards/',
+			'url'         => 'http://msrevents.local/msrawards/',
 			'description' => __( 'Recognition programme with nominees, categories, judging transparency, and ceremony routing.', 'msrevents' ),
 			'cta'         => __( 'Visit MSR Awards', 'msrevents' ),
 		),
 		'seminars'   => array(
 			'label'       => __( 'MSR Seminars', 'msrevents' ),
-			'url'         => 'http://msrevents.local:8888/msrseminars/',
+			'url'         => 'http://msrevents.local/msrseminars/',
 			'description' => __( 'Delegate learning programme with agenda, panelists, and post-event resources.', 'msrevents' ),
 			'cta'         => __( 'Visit MSR Seminars', 'msrevents' ),
 		),
 		'publishing' => array(
 			'label'       => __( 'Atlas Briefing insights', 'msrevents' ),
-			'url'         => 'http://127.0.0.1:8888/sites/wp/msrpublishing/insights/',
+			'url'         => 'http://127.0.0.1/sites/wp/msrpublishing/insights/',
 			'description' => __( 'Year-round commentary and resource library content linked from MSR programme surfaces.', 'msrevents' ),
 			'cta'         => __( 'Read Atlas Briefing', 'msrevents' ),
 		),

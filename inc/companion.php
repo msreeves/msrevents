@@ -9,7 +9,7 @@
  * @return string
  */
 function msrevents_get_companion_demo_url_default() {
-	return 'http://127.0.0.1:8888/sites/portfolio/projects/event-companion/?event=msrseminars';
+	return 'http://127.0.0.1/sites/portfolio/projects/event-companion/?event=msrseminars';
 }
 
 /**
@@ -114,7 +114,7 @@ function msrevents_render_companion_mini_agenda_note( $post_id = 0 ) {
  * @return string
  */
 function msrevents_get_companion_picker_url_default() {
-	return 'http://127.0.0.1:8888/sites/portfolio/projects/event-companion/';
+	return 'http://127.0.0.1/sites/portfolio/projects/event-companion/';
 }
 
 /**

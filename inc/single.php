@@ -57,8 +57,8 @@ function msrevents_get_event_agenda_archive_url( $post_id = 0 ) {
 	}
 
 	$slug_map = array(
-		'msrseminars' => 'http://msrevents.local:8888/msrseminars/agenda/',
-		'msrawards'   => 'http://msrevents.local:8888/msrawards/nominees/',
+		'msrseminars' => 'http://msrevents.local/msrseminars/agenda/',
+		'msrawards'   => 'http://msrevents.local/msrawards/nominees/',
 	);
 
 	$post_slug = sanitize_key( (string) get_post_field( 'post_name', $post_id ) );
