@@ -20,12 +20,12 @@
 
 .post-card {
 	&__title {
-		color: $text-primary;
+		color: $white;
 		font-family: $header-text;
 	}
 
 	&__excerpt {
-		color: $text-secondary;
+		color: $text-primary;
 	}
 }
 
@@ -182,10 +182,3 @@
 	display: inline-block;
 	margin: 0 0.25rem 0.5rem;
 }
-
-.msr-rich-text {
-	> :last-child {
-		margin-bottom: 0;
-	}
-}
-

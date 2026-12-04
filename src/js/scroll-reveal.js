@@ -50,7 +50,7 @@ function msreventsRevealNodes(root) {
 	});
 }
 
-window.msreventsRevealNodes = msreventsRevealNodes;
+window.msrreventsRevealNodes = msreventsRevealNodes;
 
 document.addEventListener('DOMContentLoaded', function () {
 	msreventsRevealNodes(document);

@@ -128,14 +128,8 @@
 
 	a {
 		font-weight: 600;
-		color: $text-primary;
-		text-decoration: underline;
+		color: $accent;
 		text-underline-offset: 0.15em;
-
-		&:hover,
-		&:focus-visible {
-			color: $accent-light;
-		}
 	}
 }
 

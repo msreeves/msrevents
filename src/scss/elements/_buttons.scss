@@ -64,21 +64,17 @@ button {
 }
 
 .ctas {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
-	align-items: center;
-	gap: var(--msr-cta-gap, 0.75rem);
+    display: flex;
+    justify-content: center;
 
-	@include media(">phone", "<=tablet") {
-		flex-direction: column;
-		align-items: stretch;
-	}
+    @include media(">phone", "<=tablet") {
+        display: block;
+    }
 
-	.btn,
-	button {
-		margin: 0;
-	}
+    button {
+        margin: 0.25rem;
+        width: 100%;
+    }
 }
 
 input[type="button"],
@@ -208,18 +204,5 @@ select {
         background-color: $gold;
         border-color: $gold;
         color: $text-primary;
-    }
-}
-
-.btn-outline-secondary {
-    color: $text-secondary;
-    border-color: $border-mid;
-    background-color: transparent;
-
-    &:hover,
-    &:focus {
-        background-color: transparent;
-        border-color: $gold;
-        color: $gold-light;
     }
 }

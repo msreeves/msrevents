@@ -38,12 +38,12 @@ function msrevents_render_footer_social_menu() {
 				<?php if ( empty( $item->url ) ) { continue; } ?>
 				<a
 					class="events-site-footer__social-link"
-					href="<?php echo esc_url( msrevents_normalize_external_url( $item->url ) ); ?>"
+					href="<?php echo esc_url( $item->url ); ?>"
 					target="_blank"
 					rel="noopener noreferrer"
 					aria-label="<?php echo esc_attr( $item->title ); ?>"
 				>
-					<i class="fa-brands fa-<?php echo esc_attr( sanitize_title( $item->title ) ); ?>" aria-hidden="true"></i>
+					<i class="fa-brands fa-<?php echo esc_attr( sanitize_title( $item->title ) ); ?> fa-2xl" aria-hidden="true"></i>
 				</a>
 			<?php endforeach; ?>
 		</div>
